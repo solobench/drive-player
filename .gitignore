@@ -1,0 +1,9 @@
+build/
+old-setup/
+.DS_Store
+server.txt
+rclone.conf
+google.json
+client_secret*.json
+*.dmg
+google.conf
